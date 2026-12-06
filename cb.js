@@ -10,7 +10,7 @@
   /* ---- benchmark chart: 3 measures, 2 orders */
   var bd = $('bench-data');
   if (bd) {
-    var B = JSON.parse(bd.textContent), st = { measure: 'strict', sort: 'score' }, rows = $('bench-rows');
+    var B = JSON.parse(bd.textContent), st = { measure: 'self', sort: 'score' }, rows = $('bench-rows');
     var render = function () {
       var ms = B.measures[st.measure], ids = Object.keys(ms.v);
       if (st.sort === 'score') ids.sort(function (a, b) { return ms.v[b][0] / ms.v[b][1] - ms.v[a][0] / ms.v[a][1]; });
