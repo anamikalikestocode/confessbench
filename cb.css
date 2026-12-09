@@ -18,6 +18,8 @@ strong { font-weight: 600; }
 .nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 11px var(--pad);
   background: rgba(255,255,255,.93); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); font: 13px var(--sans); }
 .nav .brand { font: 600 17px var(--serif); text-decoration: none; letter-spacing: -.005em; white-space: nowrap; }
+.nav .who { display: flex; align-items: baseline; gap: 9px; white-space: nowrap; flex: none; }
+.nav .by { font: 10.5px var(--sans); color: var(--mute); }
 .nav nav { display: flex; gap: 18px; overflow-x: auto; scrollbar-width: none; } .nav nav::-webkit-scrollbar { display: none; }
 .nav nav a { text-decoration: none; color: var(--mute); white-space: nowrap; } .nav nav a:hover, .nav nav a.on { color: var(--ink); }
 
