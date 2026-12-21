@@ -38,6 +38,13 @@ strong { font-weight: 600; }
 .hero .stand { font-size: clamp(19px, 2vw, 22px); line-height: 1.5; max-width: 34em; margin: 0 0 14px; }
 .hero .meta { font: 13px var(--sans); color: var(--mute); margin: 0 0 40px; }
 .hero video, .hero .poster { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0f0e0d; }
+.hero .deck { color: var(--red); }
+.hero .fig { margin-top: 26px; }
+.hero .fig-t { font: 500 clamp(26px, 3vw, 34px)/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 6px; }
+.hero .fig-s { font-size: 14px; margin-bottom: 22px; }
+.hero .bars .row { padding: 11px 0; }
+.hero .bars .track { height: 34px; }
+.hero .bars .val { font-size: 26px; font-weight: 600; }
 .hero .vcap { font: 12.5px/1.45 var(--sans); color: var(--mute); margin: 10px 0 0; }
 .toc { list-style: none; margin-top: 44px; margin-bottom: 0; padding: 0; columns: 2; column-gap: 40px; font: 15px var(--sans); border-top: 1px solid var(--ink); }
 .toc li { break-inside: avoid; border-bottom: 1px solid var(--line); }
