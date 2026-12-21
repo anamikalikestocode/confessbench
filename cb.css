@@ -280,3 +280,4 @@ h4 { font-size: 23px; margin: 44px 0 12px; grid-column: 2 / 4; }
 .qrow .loop { padding-left: 34px; padding-right: 34px; }
 @media (max-width: 760px) { .qrow { margin-left: -4px; } .qrow .loop { padding-left: 26px; padding-right: 26px; margin-right: -14px; } }
 @media (max-width: 760px) { .qrow .loop { padding: 22px 32px 19px; margin: 0 0 2px; } .qrow .loop p { font-size: 14.5px; } }
+ol.obs { padding-left: 1.3em; } ol.obs > li { margin-bottom: .9em; padding-left: .2em; } ol.obs > li::marker { font-weight: 600; } .obs .sub { margin: .45em 0 0; padding-left: 1.15em; list-style: disc; } .obs .sub li { margin-bottom: .2em; }
